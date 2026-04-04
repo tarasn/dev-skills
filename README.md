@@ -1,6 +1,6 @@
-# Gemini CLI Skills
+# Gemini/Claude/Codex CLI Skills
 
-A collection of specialized "skills" for the Gemini CLI to enhance software engineering workflows with expert guidance, standardized practices, and automated tasks.
+A collection of specialized "skills" for the Gemini/Claude/Codex CLI to enhance software engineering workflows with expert guidance, standardized practices, and automated tasks.
 
 ## Available Skills
 
@@ -9,7 +9,7 @@ Provides a comprehensive workflow for creating high-quality, atomic commits foll
 
 ## Usage
 
-To add a skill from this repository to your local Gemini CLI environment, use the `skillfish` tool:
+To add a skill from this repository to your local Claude/Gemini/Codex CLI environment, use the `skillfish` tool:
 
 ```shell
 npx skillfish add <owner/repo>
@@ -17,4 +17,4 @@ npx skillfish add <owner/repo>
 
 ## Contributing
 
-For information on the project structure and how to add new skills, please refer to [GEMINI.md](./GEMINI.md).
+For information on the project structure and how to add new skills, please refer to [GEMINI.md](./GEMINI.md)/[CLAUDE.md](CLAUDE.md)/[AGENTS.md](AGENTS.md)
