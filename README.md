@@ -7,6 +7,12 @@ A collection of specialized "skills" for the Gemini/Claude/Codex CLI to enhance 
 ### [commit](./commit/SKILL.md)
 Provides a comprehensive workflow for creating high-quality, atomic commits following the [Conventional Commits](https://www.conventionalcommits.org/) specification.
 
+### [cr](./cr/SKILL.md)
+Perform a thorough code review of changes, focusing on correctness, security, design, performance, and test coverage.
+
+### [plan](./plan/SKILL.md)
+Create a comprehensive, structured plan for complex tasks, ensuring all requirements, dependencies, and success criteria are identified before implementation.
+
 ## Usage
 
 To add a skill from this repository to your local Claude/Gemini/Codex CLI environment, use the `skillfish` tool:

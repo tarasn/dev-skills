@@ -8,6 +8,8 @@ The project is organized into individual skill directories. Each directory conta
 
 ### Key Skills
 - **commit**: Provides a comprehensive workflow for creating high-quality, atomic commits following the Conventional Commits specification. It includes instructions for understanding changes, staging specific hunks, and formatting commit messages.
+- **cr**: Performs a thorough code review of changes, evaluating correctness, security, design, performance, and test coverage with structured, actionable feedback.
+- **plan**: Create a comprehensive, structured plan for complex tasks. It includes steps for requirement analysis, codebase research, task breakdown, and validation strategies.
 
 ## Project Structure
 
