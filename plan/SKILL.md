@@ -1,6 +1,7 @@
 ---
 name: plan
 description: Create a comprehensive, structured plan for complex tasks. Use when asked to plan a change, design a new feature, or break down a large request into actionable steps before implementation.
+model: claude-opus-4-6
 ---
 
 # Task planning
